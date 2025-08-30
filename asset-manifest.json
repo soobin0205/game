@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/game/static/css/main.d04a1d08.css",
+    "main.js": "/game/static/js/main.de9770f3.js",
+    "static/js/453.9a8ee68b.chunk.js": "/game/static/js/453.9a8ee68b.chunk.js",
+    "index.html": "/game/index.html",
+    "main.d04a1d08.css.map": "/game/static/css/main.d04a1d08.css.map",
+    "main.de9770f3.js.map": "/game/static/js/main.de9770f3.js.map",
+    "453.9a8ee68b.chunk.js.map": "/game/static/js/453.9a8ee68b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d04a1d08.css",
+    "static/js/main.de9770f3.js"
+  ]
+}
